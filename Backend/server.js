@@ -13,7 +13,7 @@ mongoose.connect(process.env.MONGO_URI)
   .catch(err => console.log(err));
 
 // Import Model
-const Transaction = require('./models/transaction');
+const Transaction = require('./models/Transaction');
 
 // --- ROUTES ---
 
